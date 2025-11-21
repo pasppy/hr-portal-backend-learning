@@ -1,4 +1,0 @@
-PORT = 5001
-MONGO_URI = mongodb+srv://admin:swD1mrsfBpHA7gOs@learning-cluster.mfoirxi.mongodb.net/hr_portal
-JWT_SECRET = e04911e0c599c6e7fc22bd92f3359172a93b114dc7d88810
-
